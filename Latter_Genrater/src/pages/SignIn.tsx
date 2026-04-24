@@ -11,6 +11,7 @@ import { Loader2, Eye, EyeOff } from "lucide-react";
 import PhoneInput, { isPossiblePhoneNumber } from "react-phone-number-input";
 import "react-phone-number-input/style.css";
 import "../components/landing/landing.css";
+import logo from "../assets/edjobster09.png";
 
 const SignIn = () => {
   const [tab, setTab] = useState("signin");
@@ -337,11 +338,15 @@ const SignIn = () => {
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.5, ease: "easeOut" }}
-          className="relative z-10 max-w-md"
+          className="relative z-10 max -w-md"
         >
           <a href="/" className="flex items-center gap-2 text-foreground mb-12">
             <Zap className="h-6 w-6 text-primary" />
             <span className="font-semibold text-xl tracking-tight">AIDocsHR</span>
+            <span className="text-xs font-medium">Powered by</span>
+            <a href="https://app.edjobster.com" target="_blank" rel="noopener noreferrer">
+              <img src={logo} alt="Edjobster" className="h-7 w-auto cursor-pointer hover:opacity-80 transition-opacity" />
+            </a>
           </a>
           <h1
             className="text-foreground mb-4"

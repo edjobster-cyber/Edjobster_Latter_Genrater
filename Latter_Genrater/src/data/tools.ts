@@ -485,7 +485,7 @@ export const toolDetails: ToolDetailType[] = [
     ],
   },
   {
-    slug: "evp-builder",
+    slug: "evp-builders",
     icon: Gem,
     title: "EVP Builder",
     tagline: "Define why talent should choose you",
